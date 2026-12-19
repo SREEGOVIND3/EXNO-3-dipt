@@ -1,7 +1,7 @@
 # Histogram Equalization Using OpenCV
 
-## Name: AKASH PRAKASH
-## Reg No: 212224240008
+## Name: SREE GOVIND SA
+## Reg No: 212224240159
 
 ## Aim
 
